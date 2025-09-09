@@ -13,7 +13,6 @@ from typing import Optional
 # Імпортуємо систему обробки помилок
 from utils.errors import (
     LoggingError,
-    FileProcessingError,
     safe_execute,
     handle_parser_errors
 )
