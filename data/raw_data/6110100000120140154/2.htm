@@ -1,0 +1,2280 @@
+<!DOCTYPE html>
+<html lang="uk"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>НКС | Земельні ділянки</title>
+                    <link rel="stylesheet" href="2_files/bootstrap.2b8c0904.css">
+        <!--suppress CssUnusedSymbol -->
+        <style>
+            .form-input-placeholder::placeholder {
+                color: rgba(173, 181, 189, 1);
+                opacity: 1;
+            }
+        </style>
+    
+
+    <link rel="stylesheet" href="2_files/land-info.61882e58.css">
+</head>
+<body class="modal-open" style="padding-right: 17px;">
+    <div id="wrapper">
+                <nav class="navbar-default navbar-static-side" role="navigation">
+    <div class="sidebar-collapse">
+        <ul class="nav metismenu" id="side-menu">
+            <li class="nav-header">
+                <div class="profile-element text-center overflow-hidden">
+                    <img src="2_files/logo.png" class="logo-image mr-2" alt="Logo">
+                    <div class="logo-element inline">НКС</div>
+                </div>
+                <div class="logo-element">НКС</div>
+            </li>
+                                        <li class="active">
+                    <a href="http://readonly.dzk.gov.ua/land" data-title="Земельні ділянки">
+                        <i class="fa fa-th-large" aria-hidden="true"></i>
+                        <span class="nav-label">Земельні ділянки</span>
+                    </a>
+                </li>
+                                                    <li>
+                    <a href="http://readonly.dzk.gov.ua/reclamation" data-title="Меліоративні мережі">
+                        <i class="fa fa-recycle" aria-hidden="true"></i>
+                        <span class="nav-label">Меліоративні мережі</span>
+                    </a>
+                </li>
+                                                    <li>
+                    <a href="http://readonly.dzk.gov.ua/restriction" data-title="Обмеження у використанні земель">
+                        <i class="fa fa-registered" aria-hidden="true"></i>
+                        <span class="nav-label">Обмеження</span>
+                    </a>
+                </li>
+                                                <li>
+                <a href="http://readonly.dzk.gov.ua/notification" data-title="Повідомлення">
+                    <i class="fa fa-info-circle" aria-hidden="true"></i>
+                    <span class="nav-label">Повідомлення</span>
+                                            <span class="label label-info float-right">1</span>
+                                    </a>
+            </li>
+            <li>
+                <a href="http://readonly.dzk.gov.ua/help" data-title="Довідка">
+                    <i class="fa fa-question-circle" aria-hidden="true"></i>
+                    <span class="nav-label">Довідка</span>
+                </a>
+            </li>
+                            <li>
+                    <a href="http://readonly.dzk.gov.ua/public-map" target="_blank" data-title="Карта" onclick="document.querySelectorAll('.navbar-default .nav > li > a:focus').forEach(function(element) { element.blur(); });">
+                        <i class="fa fa-map" aria-hidden="true"></i>
+                        <span class="nav-label">Карта</span>
+                    </a>
+                </li>
+                        <li>
+                <a href="#" data-title="Налаштування">
+                    <i class="fa fa-cogs" aria-hidden="true"></i>
+                    <span class="nav-label">Налаштування</span>
+                    <span class="fa arrow"></span>
+                </a>
+                <ul class="nav nav-second-level collapse">
+                    <li>
+                        <a href="http://readonly.dzk.gov.ua/account" data-title="Обліковий запис">Обліковий запис</a>
+                    </li>
+                    <li>
+                        <a href="http://readonly.dzk.gov.ua/cert" data-title="Сертифікат користувача">Сертифікат</a>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+</nav>
+        <div id="page-wrapper" class="gray-bg">
+                        <div class="row border-bottom">
+                <nav class="navbar navbar-static-top" role="navigation" style="margin-bottom: 0">
+                    <div class="navbar-header">
+                        <a class="navbar-minimalize minimalize-styl-2 btn btn-primary " href="#">
+                            <i class="fa fa-bars"></i>
+                        </a>
+                    </div>
+                    <ul class="nav navbar-top-links navbar-right">
+                        <li class="dropdown">
+                            <a class="dropdown-toggle count-info" data-toggle="dropdown" href="#" aria-expanded="false">
+                                <i class="fa fa-user-o" aria-hidden="true"></i> Святослав
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a href="#" class="dropdown-item" data-toggle="modal" data-target="#changePasswordDialog">
+                                        <i class="fa fa-key fa-fw" aria-hidden="true"></i> Зміна паролю
+                                    </a>
+                                </li>
+                                <li class="dropdown-divider"></li>
+                                <li>
+                                    <a href="http://readonly.dzk.gov.ua/account" class="dropdown-item">
+                                        <i class="fa fa-address-card-o fa-fw" aria-hidden="true"></i> Обліковий запис
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="http://readonly.dzk.gov.ua/cert" class="dropdown-item">
+                                        <i class="fa fa-certificate fa-fw" aria-hidden="true"></i> Сертифікат
+                                    </a>
+                                </li>
+                                                            </ul>
+                        </li>
+                        <li class="dropdown">
+                            <a class="count-info" href="http://readonly.dzk.gov.ua/notification">
+                                <i class="fa fa-bell"></i>
+                                                                    <span class="label label-primary">1</span>
+                                                            </a>
+                        </li>
+                        <li>
+                            <a href="http://readonly.dzk.gov.ua/logout">
+                                <i class="fa fa-sign-out"></i> Вийти                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+
+                            <div class="row wrapper border-bottom white-bg page-heading">
+        <div class="col-sm-12">
+            <h2>Земельні ділянки</h2>
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item">
+                    <a href="http://readonly.dzk.gov.ua/land">Пошукові фільтри</a>
+                </li>
+                <li class="breadcrumb-item active">
+                                            <strong>6110100000:12:014:0154</strong>
+                                    </li>
+            </ol>
+        </div>
+    </div>
+
+                            <div class="wrapper wrapper-content">
+        <div class="row">
+            <div class="col">
+                <div class="ibox" id="iBoxInfo">
+                    <div class="ibox-title">
+                        <h5>Відомості про земельну ділянку</h5>
+                        <div class="ibox-tools">
+                            <a class="fullscreen-link">
+                                <i class="fa fa-window-maximize" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="ibox-content">
+                        <div class="sk-spinner sk-spinner-wave">
+    <div class="sk-rect1"></div>
+    <div class="sk-rect2"></div>
+    <div class="sk-rect3"></div>
+    <div class="sk-rect4"></div>
+    <div class="sk-rect5"></div>
+</div>                                                                            <p>
+                                                                        
+                                                                        
+                                                                        
+        <button class="btn btn-default" data-toggle="modal" data-target="#showCadPlanDialog" title="Зображення кадастрового плану">
+                                    <i class="fa fa-file-image-o" aria-hidden="true"></i>
+                                    Кадастровий план
+                                </button>
+                                <button class="btn btn-default" data-toggle="modal" data-target="#showExplicationOfLandsDialog" title="Експлікація земельних угідь">
+                                    <i class="fa fa-file-text-o" aria-hidden="true"></i>
+                                    Експлікація земельних угідь
+                                </button>
+                                                                    <a class="btn btn-white btn-bitbucket" href="http://readonly.dzk.gov.ua/public-map?cadnum=6110100000:12:014:0154" title="Земельна ділянка на кадастровій карті" target="_blank">
+                                        <i class="fa fa-map-marker" aria-hidden="true"></i>
+                                        Карта
+                                    </a>
+                                                                <button class="btn btn-default copy-action" title="Копіювати" data-clipboard-target="#landInfoData">
+                                    <i class="fa fa-files-o" aria-hidden="true"></i>
+                                </button>
+                                <button class="btn btn-default" title="Завантажити в форматі PDF" id="landInfoPdf" data-url="/land/38620655/pdf">
+                                    <i class="fa fa-file-pdf-o" aria-hidden="true"></i>
+                                </button>
+                            </p>
+                            <div id="landInfoData">
+                                    <table class="table table-bordered">
+                    <thead>
+            <tr>
+                <td colspan="2">
+                    <div class="font-bold">Відомості про земельну ділянку</div>
+                </td>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>Кадастровий номер</td>
+                <td>6110100000:12:014:0154</td>
+            </tr>
+            <tr>
+                <td>Адреса зем. ділянки</td>
+                <td>Тернопільська область, Тернопільський район, м.Тернопіль, вулиця Гайова, 21</td>
+            </tr>
+            <tr>
+                <td>Категорія земель</td>
+                <td>Землі промисловості, транспорту, електронних комунікацій, енергетики, оборони та іншого призначення</td>
+            </tr>
+                                                            <tr>
+                <td>Цільове призначення</td>
+                <td>11.02 Для розміщення та експлуатації основних, 
+підсобних і допоміжних будівель та споруд підприємств переробної, 
+машинобудівної та іншої промисловості, включаючи об’єкти оброблення 
+відходів, зокрема із енергогенеруючим блоком</td>
+            </tr>
+            <tr>
+                <td>Площа</td>
+                <td>    6.3533
+
+                                                    га
+                        </td>
+            </tr>
+                                                                        
+                                                            <tr>
+                <td colspan="2">Нормативна грошова оцінка</td>
+            </tr>
+            <tr>
+                <td>Значення, гривень</td>
+                <td>
+                                            51453782.76
+                                    </td>
+            </tr>
+            <tr>
+                <td>Дата оцінки земель</td>
+                <td>
+                                            04.04.2025
+                                    </td>
+            </tr>
+            </tbody>
+            <thead>
+            <tr>
+                <td colspan="2">
+                    <div class="font-bold">Відомості про державну реєстрацію земельної ділянки</div>
+                </td>
+            </tr>
+            </thead>
+            <tbody>
+                            <tr>
+                    <td>Інформація про документацію із землеустрою, на підставі якої здійснена державна реєстрація
+                        земельної ділянки
+                    </td>
+                    <td>
+                                                                        
+                                                Технічна документація із
+ землеустрою щодо встановлення (відновлення) меж земельної ділянки в 
+натурі (на місцевості),
+                                        25.06.2018;<br>
+                                                                        
+                                                                        
+                        Фізична особа підприємець Боднарчук Іванна  
+Дмитрівна,                                Боднарчук Іванна Дмитрівна
+                                                                        </td>
+                </tr>
+                        <tr>
+                <td>Орган, який зареєстрував земельну ділянку</td>
+                <td>
+                                            Відділ у м. Тернополі 
+Міськрайонного управління у Тернопільському районі та м. Тернополі 
+Головного управління Держгеокадастру у Тернопільській області
+                                    </td>
+            </tr>
+            <tr>
+                <td>Дата державної реєстрації земельної ділянки</td>
+                <td>
+                                            05.04.2021
+                                    </td>
+            </tr>
+            </tbody>
+                            <thead>
+                <tr>
+                    <td colspan="2">
+                        <div class="font-bold">Відомості про суб’єкта права власності на земельну ділянку</div>
+                    </td>
+                </tr>
+                </thead>
+                <tbody>
+                                    <tr>
+                        <td>Вид права</td>
+                        <td>Право власності</td>
+                    </tr>
+                    <tr>
+                        <td colspan="2">Інформація про власників (користувачів) земельної ділянки</td>
+                    </tr>
+                    <tr>
+                        <td>
+                                                            Найменування
+                                                    </td>
+                        <td>
+                            ТЕРНОПІЛЬСЬКА МІСЬКА РАДА
+                                                    </td>
+                    </tr>
+                                            <tr>
+                            <td>Код ЄДРПОУ</td>
+                            <td>34334305</td>
+                        </tr>
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                        <tr>
+                            <td>Частка у спільній власності</td>
+                            <td>1/1</td>
+                        </tr>
+                                        <tr>
+                        <td>Документ, який є підставою для виникнення права</td>
+                        <td>
+                                                    </td>
+                    </tr>
+                    <tr>
+                        <td>Документ, що посвідчує право</td>
+                        <td>
+                                                    </td>
+                    </tr>
+                    <tr>
+                        <td colspan="2">
+                            Відомості про державну реєстрацію речового права на нерухоме майно
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Дата державної реєстрації речового права на нерухоме майно</td>
+                        <td>
+                                                            23.03.2023
+                                                    </td>
+                    </tr>
+                    <tr>
+                        <td>Реєстраційний номер земельної ділянки у Державному реєстрі прав</td>
+                        <td>49730796</td>
+                    </tr>
+                    <tr>
+                        <td>Відомості про орган державної реєстрації прав</td>
+                        <td>Заводська селищна рада Чортківського району</td>
+                    </tr>
+                                    <tr>
+                        <td>Вид права</td>
+                        <td>Право постійного користування земельною ділянкою</td>
+                    </tr>
+                    <tr>
+                        <td colspan="2">Інформація про власників (користувачів) земельної ділянки</td>
+                    </tr>
+                    <tr>
+                        <td>
+                                                            Найменування
+                                                    </td>
+                        <td>
+                            АКЦІОНЕРНЕ ТОВАРИСТВО "ДЕРЖАВНА ПРОДОВОЛЬЧО-ЗЕРНОВА КОРПОРАЦІЯ УКРАЇНИ"
+                                                    </td>
+                    </tr>
+                                            <tr>
+                            <td>Код ЄДРПОУ</td>
+                            <td>37243279</td>
+                        </tr>
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                    <tr>
+                        <td>Документ, який є підставою для виникнення права</td>
+                        <td>
+                                                    </td>
+                    </tr>
+                    <tr>
+                        <td>Документ, що посвідчує право</td>
+                        <td>
+                                                    </td>
+                    </tr>
+                    <tr>
+                        <td colspan="2">
+                            Відомості про державну реєстрацію речового права на нерухоме майно
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Дата державної реєстрації речового права на нерухоме майно</td>
+                        <td>
+                                                            23.03.2023
+                                                    </td>
+                    </tr>
+                    <tr>
+                        <td>Реєстраційний номер земельної ділянки у Державному реєстрі прав</td>
+                        <td>49730843</td>
+                    </tr>
+                    <tr>
+                        <td>Відомості про орган державної реєстрації прав</td>
+                        <td>Заводська селищна рада Чортківського району</td>
+                    </tr>
+                                </tbody>
+                                                                                                <thead>
+                        <tr>
+                            <td colspan="2">
+                                <div class="font-bold">
+                                    Відомості про обмеження у використанні земельної ділянки
+                                </div>
+                            </td>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Вид обмеження у використанні земельної ділянки</td>
+                            <td>Санітарні зони, відстані, розриви</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Площа земельної ділянки (її частини), на яку поширюється дія обмеження
+                            </td>
+                            <td>
+                                                                        3.5732
+
+                                    га
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Підстава для виникнення обмеження у використанні земельної ділянки
+                            </td>
+                            <td>
+                                Закон<br>
+                                                                    
+Державні санітарні правила та норми "Гігієнічні вимоги щодо облаштування
+ і утримання кладовищ в населених пунктах України" ДСанПіН 2.2.2.028-99<br>
+                                                                                                    01.07.1999<br>
+                                                                                            </td>
+                        </tr>
+                                                <tr>
+                            <td>Дата державної реєстрації обмеження</td>
+                            <td>
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>Строк дії обмеження</td>
+                            <td>
+                                                                    безстроково
+                                                            </td>
+                        </tr>
+                        </tbody>
+                                                                                <thead>
+                        <tr>
+                            <td colspan="2">
+                                <div class="font-bold">
+                                    Відомості про обмеження у використанні земельної ділянки
+                                </div>
+                            </td>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Вид обмеження у використанні земельної ділянки</td>
+                            <td>Охоронна зона навколо (уздовж) об’єкта енергетичної системи</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Площа земельної ділянки (її частини), на яку поширюється дія обмеження
+                            </td>
+                            <td>
+                                                                        0.0105
+
+                                    га
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Підстава для виникнення обмеження у використанні земельної ділянки
+                            </td>
+                            <td>
+                                Закон<br>
+                                                                    Про електроенергетику<br>
+                                                                                                    16.10.1997<br>
+                                                                                            </td>
+                        </tr>
+                                                <tr>
+                            <td>Дата державної реєстрації обмеження</td>
+                            <td>
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>Строк дії обмеження</td>
+                            <td>
+                                                                    безстроково
+                                                            </td>
+                        </tr>
+                        </tbody>
+                                                                                <thead>
+                        <tr>
+                            <td colspan="2">
+                                <div class="font-bold">
+                                    Відомості про обмеження у використанні земельної ділянки
+                                </div>
+                            </td>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Вид обмеження у використанні земельної ділянки</td>
+                            <td>Охоронна зона навколо (уздовж) об’єкта енергетичної системи</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Площа земельної ділянки (її частини), на яку поширюється дія обмеження
+                            </td>
+                            <td>
+                                                                        0.0039
+
+                                    га
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Підстава для виникнення обмеження у використанні земельної ділянки
+                            </td>
+                            <td>
+                                Закон<br>
+                                                                    Про електроенергетику<br>
+                                                                                                    16.10.1997<br>
+                                                                                            </td>
+                        </tr>
+                                                <tr>
+                            <td>Дата державної реєстрації обмеження</td>
+                            <td>
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>Строк дії обмеження</td>
+                            <td>
+                                                                    безстроково
+                                                            </td>
+                        </tr>
+                        </tbody>
+                                                                                <thead>
+                        <tr>
+                            <td colspan="2">
+                                <div class="font-bold">
+                                    Відомості про обмеження у використанні земельної ділянки
+                                </div>
+                            </td>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Вид обмеження у використанні земельної ділянки</td>
+                            <td>Охоронна зона навколо (уздовж) об’єкта енергетичної системи</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Площа земельної ділянки (її частини), на яку поширюється дія обмеження
+                            </td>
+                            <td>
+                                                                        0.0232
+
+                                    га
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Підстава для виникнення обмеження у використанні земельної ділянки
+                            </td>
+                            <td>
+                                Закон<br>
+                                                                    Про електроенергетику<br>
+                                                                                                    16.10.1997<br>
+                                                                                            </td>
+                        </tr>
+                                                <tr>
+                            <td>Дата державної реєстрації обмеження</td>
+                            <td>
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>Строк дії обмеження</td>
+                            <td>
+                                                                    безстроково
+                                                            </td>
+                        </tr>
+                        </tbody>
+                                                                                <thead>
+                        <tr>
+                            <td colspan="2">
+                                <div class="font-bold">
+                                    Відомості про обмеження у використанні земельної ділянки
+                                </div>
+                            </td>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Вид обмеження у використанні земельної ділянки</td>
+                            <td>Охоронна зона навколо (уздовж) об’єкта енергетичної системи</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Площа земельної ділянки (її частини), на яку поширюється дія обмеження
+                            </td>
+                            <td>
+                                                                        0.0338
+
+                                    га
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Підстава для виникнення обмеження у використанні земельної ділянки
+                            </td>
+                            <td>
+                                Закон<br>
+                                                                    Про електроенергетику<br>
+                                                                                                    16.10.1997<br>
+                                                                                            </td>
+                        </tr>
+                                                <tr>
+                            <td>Дата державної реєстрації обмеження</td>
+                            <td>
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>Строк дії обмеження</td>
+                            <td>
+                                                                    безстроково
+                                                            </td>
+                        </tr>
+                        </tbody>
+                                                                                <thead>
+                        <tr>
+                            <td colspan="2">
+                                <div class="font-bold">
+                                    Відомості про обмеження у використанні земельної ділянки
+                                </div>
+                            </td>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Вид обмеження у використанні земельної ділянки</td>
+                            <td>Охоронна зона навколо (уздовж) об’єкта енергетичної системи</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Площа земельної ділянки (її частини), на яку поширюється дія обмеження
+                            </td>
+                            <td>
+                                                                        0.0229
+
+                                    га
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Підстава для виникнення обмеження у використанні земельної ділянки
+                            </td>
+                            <td>
+                                Закон<br>
+                                                                    Про електроенергетику<br>
+                                                                                                    16.10.1997<br>
+                                                                                            </td>
+                        </tr>
+                                                <tr>
+                            <td>Дата державної реєстрації обмеження</td>
+                            <td>
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>Строк дії обмеження</td>
+                            <td>
+                                                                    безстроково
+                                                            </td>
+                        </tr>
+                        </tbody>
+                                                                                <thead>
+                        <tr>
+                            <td colspan="2">
+                                <div class="font-bold">
+                                    Відомості про обмеження у використанні земельної ділянки
+                                </div>
+                            </td>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Вид обмеження у використанні земельної ділянки</td>
+                            <td>Охоронна зона навколо (уздовж) об’єкта енергетичної системи</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Площа земельної ділянки (її частини), на яку поширюється дія обмеження
+                            </td>
+                            <td>
+                                                                        0.0086
+
+                                    га
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Підстава для виникнення обмеження у використанні земельної ділянки
+                            </td>
+                            <td>
+                                Закон<br>
+                                                                    Про електроенергетику<br>
+                                                                                                    16.10.1997<br>
+                                                                                            </td>
+                        </tr>
+                                                <tr>
+                            <td>Дата державної реєстрації обмеження</td>
+                            <td>
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>Строк дії обмеження</td>
+                            <td>
+                                                                    безстроково
+                                                            </td>
+                        </tr>
+                        </tbody>
+                                                                                <thead>
+                        <tr>
+                            <td colspan="2">
+                                <div class="font-bold">
+                                    Відомості про обмеження у використанні земельної ділянки
+                                </div>
+                            </td>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Вид обмеження у використанні земельної ділянки</td>
+                            <td>Охоронна зона навколо (уздовж) об’єкта енергетичної системи</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Площа земельної ділянки (її частини), на яку поширюється дія обмеження
+                            </td>
+                            <td>
+                                                                        0.0248
+
+                                    га
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Підстава для виникнення обмеження у використанні земельної ділянки
+                            </td>
+                            <td>
+                                Закон<br>
+                                                                    Про електроенергетику<br>
+                                                                                                    16.10.1997<br>
+                                                                                            </td>
+                        </tr>
+                                                <tr>
+                            <td>Дата державної реєстрації обмеження</td>
+                            <td>
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>Строк дії обмеження</td>
+                            <td>
+                                                                    безстроково
+                                                            </td>
+                        </tr>
+                        </tbody>
+                                                                                <thead>
+                        <tr>
+                            <td colspan="2">
+                                <div class="font-bold">
+                                    Відомості про обмеження у використанні земельної ділянки
+                                </div>
+                            </td>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Вид обмеження у використанні земельної ділянки</td>
+                            <td>Охоронна зона навколо (уздовж) об’єкта енергетичної системи</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Площа земельної ділянки (її частини), на яку поширюється дія обмеження
+                            </td>
+                            <td>
+                                                                        0.0054
+
+                                    га
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Підстава для виникнення обмеження у використанні земельної ділянки
+                            </td>
+                            <td>
+                                Закон<br>
+                                                                    Про електроенергетику<br>
+                                                                                                    16.10.1997<br>
+                                                                                            </td>
+                        </tr>
+                                                <tr>
+                            <td>Дата державної реєстрації обмеження</td>
+                            <td>
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>Строк дії обмеження</td>
+                            <td>
+                                                                    безстроково
+                                                            </td>
+                        </tr>
+                        </tbody>
+                                                                                <thead>
+                        <tr>
+                            <td colspan="2">
+                                <div class="font-bold">
+                                    Відомості про обмеження у використанні земельної ділянки
+                                </div>
+                            </td>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Вид обмеження у використанні земельної ділянки</td>
+                            <td>Охоронна зона навколо (уздовж) об’єкта енергетичної системи</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Площа земельної ділянки (її частини), на яку поширюється дія обмеження
+                            </td>
+                            <td>
+                                                                        0.0187
+
+                                    га
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Підстава для виникнення обмеження у використанні земельної ділянки
+                            </td>
+                            <td>
+                                Закон<br>
+                                                                    Про електроенергетику<br>
+                                                                                                    16.10.1997<br>
+                                                                                            </td>
+                        </tr>
+                                                <tr>
+                            <td>Дата державної реєстрації обмеження</td>
+                            <td>
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>Строк дії обмеження</td>
+                            <td>
+                                                                    безстроково
+                                                            </td>
+                        </tr>
+                        </tbody>
+                                                                                <thead>
+                        <tr>
+                            <td colspan="2">
+                                <div class="font-bold">
+                                    Відомості про обмеження у використанні земельної ділянки
+                                </div>
+                            </td>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Вид обмеження у використанні земельної ділянки</td>
+                            <td>Охоронна зона навколо (уздовж) об’єкта енергетичної системи</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Площа земельної ділянки (її частини), на яку поширюється дія обмеження
+                            </td>
+                            <td>
+                                                                        0.0195
+
+                                    га
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Підстава для виникнення обмеження у використанні земельної ділянки
+                            </td>
+                            <td>
+                                Закон<br>
+                                                                    Про електроенергетику<br>
+                                                                                                    16.10.1997<br>
+                                                                                            </td>
+                        </tr>
+                                                <tr>
+                            <td>Дата державної реєстрації обмеження</td>
+                            <td>
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>Строк дії обмеження</td>
+                            <td>
+                                                                    безстроково
+                                                            </td>
+                        </tr>
+                        </tbody>
+                                                                                <thead>
+                        <tr>
+                            <td colspan="2">
+                                <div class="font-bold">
+                                    Відомості про обмеження у використанні земельної ділянки
+                                </div>
+                            </td>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Вид обмеження у використанні земельної ділянки</td>
+                            <td>Охоронна зона навколо (уздовж) об’єкта енергетичної системи</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Площа земельної ділянки (її частини), на яку поширюється дія обмеження
+                            </td>
+                            <td>
+                                                                        0.0040
+
+                                    га
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Підстава для виникнення обмеження у використанні земельної ділянки
+                            </td>
+                            <td>
+                                Закон<br>
+                                                                    Про електроенергетику<br>
+                                                                                                    16.10.1997<br>
+                                                                                            </td>
+                        </tr>
+                                                <tr>
+                            <td>Дата державної реєстрації обмеження</td>
+                            <td>
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>Строк дії обмеження</td>
+                            <td>
+                                                                    безстроково
+                                                            </td>
+                        </tr>
+                        </tbody>
+                                                                                <thead>
+                        <tr>
+                            <td colspan="2">
+                                <div class="font-bold">
+                                    Відомості про обмеження у використанні земельної ділянки
+                                </div>
+                            </td>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Вид обмеження у використанні земельної ділянки</td>
+                            <td>Охоронна зона навколо (уздовж) об’єкта енергетичної системи</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Площа земельної ділянки (її частини), на яку поширюється дія обмеження
+                            </td>
+                            <td>
+                                                                        0.0302
+
+                                    га
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Підстава для виникнення обмеження у використанні земельної ділянки
+                            </td>
+                            <td>
+                                Закон<br>
+                                                                    Про електроенергетику<br>
+                                                                                                    16.10.1997<br>
+                                                                                            </td>
+                        </tr>
+                                                <tr>
+                            <td>Дата державної реєстрації обмеження</td>
+                            <td>
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>Строк дії обмеження</td>
+                            <td>
+                                                                    безстроково
+                                                            </td>
+                        </tr>
+                        </tbody>
+                                                                                <thead>
+                        <tr>
+                            <td colspan="2">
+                                <div class="font-bold">
+                                    Відомості про обмеження у використанні земельної ділянки
+                                </div>
+                            </td>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Вид обмеження у використанні земельної ділянки</td>
+                            <td>Охоронна зона навколо (уздовж) об’єкта енергетичної системи</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Площа земельної ділянки (її частини), на яку поширюється дія обмеження
+                            </td>
+                            <td>
+                                                                        0.0153
+
+                                    га
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Підстава для виникнення обмеження у використанні земельної ділянки
+                            </td>
+                            <td>
+                                Закон<br>
+                                                                    Про електроенергетику<br>
+                                                                                                    16.10.1997<br>
+                                                                                            </td>
+                        </tr>
+                                                <tr>
+                            <td>Дата державної реєстрації обмеження</td>
+                            <td>
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>Строк дії обмеження</td>
+                            <td>
+                                                                    безстроково
+                                                            </td>
+                        </tr>
+                        </tbody>
+                                                                                <thead>
+                        <tr>
+                            <td colspan="2">
+                                <div class="font-bold">
+                                    Відомості про обмеження у використанні земельної ділянки
+                                </div>
+                            </td>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Вид обмеження у використанні земельної ділянки</td>
+                            <td>Охоронна зона навколо (уздовж) об’єкта енергетичної системи</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Площа земельної ділянки (її частини), на яку поширюється дія обмеження
+                            </td>
+                            <td>
+                                                                        0.0353
+
+                                    га
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Підстава для виникнення обмеження у використанні земельної ділянки
+                            </td>
+                            <td>
+                                Закон<br>
+                                                                    Про електроенергетику<br>
+                                                                                                    16.10.1997<br>
+                                                                                            </td>
+                        </tr>
+                                                <tr>
+                            <td>Дата державної реєстрації обмеження</td>
+                            <td>
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>Строк дії обмеження</td>
+                            <td>
+                                                                    безстроково
+                                                            </td>
+                        </tr>
+                        </tbody>
+                                                                                <thead>
+                        <tr>
+                            <td colspan="2">
+                                <div class="font-bold">
+                                    Відомості про обмеження у використанні земельної ділянки
+                                </div>
+                            </td>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Вид обмеження у використанні земельної ділянки</td>
+                            <td>Охоронна зона навколо (уздовж) об’єкта зв’язку</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Площа земельної ділянки (її частини), на яку поширюється дія обмеження
+                            </td>
+                            <td>
+                                                                        0.0010
+
+                                    га
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Підстава для виникнення обмеження у використанні земельної ділянки
+                            </td>
+                            <td>
+                                Закон<br>
+                                                                    Про телекомунікації'<br>
+                                                                                                    18.11.2003<br>
+                                                                                            </td>
+                        </tr>
+                                                <tr>
+                            <td>Дата державної реєстрації обмеження</td>
+                            <td>
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>Строк дії обмеження</td>
+                            <td>
+                                                                    безстроково
+                                                            </td>
+                        </tr>
+                        </tbody>
+                                                                                <thead>
+                        <tr>
+                            <td colspan="2">
+                                <div class="font-bold">
+                                    Відомості про обмеження у використанні земельної ділянки
+                                </div>
+                            </td>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Вид обмеження у використанні земельної ділянки</td>
+                            <td>Охоронна зона навколо (уздовж) об’єкта зв’язку</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Площа земельної ділянки (її частини), на яку поширюється дія обмеження
+                            </td>
+                            <td>
+                                                                        0.0055
+
+                                    га
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Підстава для виникнення обмеження у використанні земельної ділянки
+                            </td>
+                            <td>
+                                Закон<br>
+                                                                    Про телекомунікації'<br>
+                                                                                                    18.11.2003<br>
+                                                                                            </td>
+                        </tr>
+                                                <tr>
+                            <td>Дата державної реєстрації обмеження</td>
+                            <td>
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>Строк дії обмеження</td>
+                            <td>
+                                                                    безстроково
+                                                            </td>
+                        </tr>
+                        </tbody>
+                                                                                <thead>
+                        <tr>
+                            <td colspan="2">
+                                <div class="font-bold">
+                                    Відомості про обмеження у використанні земельної ділянки
+                                </div>
+                            </td>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Вид обмеження у використанні земельної ділянки</td>
+                            <td>Охоронна зона навколо інженерних комунікацій</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Площа земельної ділянки (її частини), на яку поширюється дія обмеження
+                            </td>
+                            <td>
+                                                                        0.0020
+
+                                    га
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Підстава для виникнення обмеження у використанні земельної ділянки
+                            </td>
+                            <td>
+                                Закон<br>
+                                                                    Про 
+затвердження Єдиних правил ремонту і утримання автомобільних доріг, 
+вулиць, залізничних переїздів, правил користування ними та охорони<br>
+                                                                                                    30.03.1994<br>
+                                                                                            </td>
+                        </tr>
+                                                <tr>
+                            <td>Дата державної реєстрації обмеження</td>
+                            <td>
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>Строк дії обмеження</td>
+                            <td>
+                                                                    безстроково
+                                                            </td>
+                        </tr>
+                        </tbody>
+                                                                                <thead>
+                        <tr>
+                            <td colspan="2">
+                                <div class="font-bold">
+                                    Відомості про обмеження у використанні земельної ділянки
+                                </div>
+                            </td>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Вид обмеження у використанні земельної ділянки</td>
+                            <td>Охоронна зона навколо інженерних комунікацій</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Площа земельної ділянки (її частини), на яку поширюється дія обмеження
+                            </td>
+                            <td>
+                                                                        0.0013
+
+                                    га
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Підстава для виникнення обмеження у використанні земельної ділянки
+                            </td>
+                            <td>
+                                Закон<br>
+                                                                    Про 
+затвердження Єдиних правил ремонту і утримання автомобільних доріг, 
+вулиць, залізничних переїздів, правил користування ними та охорони<br>
+                                                                                                    30.03.1994<br>
+                                                                                            </td>
+                        </tr>
+                                                <tr>
+                            <td>Дата державної реєстрації обмеження</td>
+                            <td>
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>Строк дії обмеження</td>
+                            <td>
+                                                                    безстроково
+                                                            </td>
+                        </tr>
+                        </tbody>
+                                                                                <thead>
+                        <tr>
+                            <td colspan="2">
+                                <div class="font-bold">
+                                    Відомості про обмеження у використанні земельної ділянки
+                                </div>
+                            </td>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Вид обмеження у використанні земельної ділянки</td>
+                            <td>Охоронна зона навколо інженерних комунікацій</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Площа земельної ділянки (її частини), на яку поширюється дія обмеження
+                            </td>
+                            <td>
+                                                                        0.0350
+
+                                    га
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Підстава для виникнення обмеження у використанні земельної ділянки
+                            </td>
+                            <td>
+                                Закон<br>
+                                                                    Про 
+затвердження Єдиних правил ремонту і утримання автомобільних доріг, 
+вулиць, залізничних переїздів, правил користування ними та охорони<br>
+                                                                                                    30.03.1994<br>
+                                                                                            </td>
+                        </tr>
+                                                <tr>
+                            <td>Дата державної реєстрації обмеження</td>
+                            <td>
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>Строк дії обмеження</td>
+                            <td>
+                                                                    безстроково
+                                                            </td>
+                        </tr>
+                        </tbody>
+                                                                                <thead>
+                        <tr>
+                            <td colspan="2">
+                                <div class="font-bold">
+                                    Відомості про обмеження у використанні земельної ділянки
+                                </div>
+                            </td>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Вид обмеження у використанні земельної ділянки</td>
+                            <td>Охоронна зона навколо інженерних комунікацій</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Площа земельної ділянки (її частини), на яку поширюється дія обмеження
+                            </td>
+                            <td>
+                                                                        0.0505
+
+                                    га
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Підстава для виникнення обмеження у використанні земельної ділянки
+                            </td>
+                            <td>
+                                Закон<br>
+                                                                    Про 
+затвердження Єдиних правил ремонту і утримання автомобільних доріг, 
+вулиць, залізничних переїздів, правил користування ними та охорони<br>
+                                                                                                    30.03.1994<br>
+                                                                                            </td>
+                        </tr>
+                                                <tr>
+                            <td>Дата державної реєстрації обмеження</td>
+                            <td>
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>Строк дії обмеження</td>
+                            <td>
+                                                                    безстроково
+                                                            </td>
+                        </tr>
+                        </tbody>
+                                                                                <thead>
+                        <tr>
+                            <td colspan="2">
+                                <div class="font-bold">
+                                    Відомості про обмеження у використанні земельної ділянки
+                                </div>
+                            </td>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Вид обмеження у використанні земельної ділянки</td>
+                            <td>Охоронна зона навколо інженерних комунікацій</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Площа земельної ділянки (її частини), на яку поширюється дія обмеження
+                            </td>
+                            <td>
+                                                                        0.1189
+
+                                    га
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Підстава для виникнення обмеження у використанні земельної ділянки
+                            </td>
+                            <td>
+                                Закон<br>
+                                                                    Про 
+затвердження Єдиних правил ремонту і утримання автомобільних доріг, 
+вулиць, залізничних переїздів, правил користування ними та охорони<br>
+                                                                                                    30.03.1994<br>
+                                                                                            </td>
+                        </tr>
+                                                <tr>
+                            <td>Дата державної реєстрації обмеження</td>
+                            <td>
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>Строк дії обмеження</td>
+                            <td>
+                                                                    безстроково
+                                                            </td>
+                        </tr>
+                        </tbody>
+                                                                                <thead>
+                        <tr>
+                            <td colspan="2">
+                                <div class="font-bold">
+                                    Відомості про обмеження у використанні земельної ділянки
+                                </div>
+                            </td>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Вид обмеження у використанні земельної ділянки</td>
+                            <td>Охоронна зона навколо інженерних комунікацій</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Площа земельної ділянки (її частини), на яку поширюється дія обмеження
+                            </td>
+                            <td>
+                                                                        0.0298
+
+                                    га
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Підстава для виникнення обмеження у використанні земельної ділянки
+                            </td>
+                            <td>
+                                Закон<br>
+                                                                    Про 
+затвердження Єдиних правил ремонту і утримання автомобільних доріг, 
+вулиць, залізничних переїздів, правил користування ними та охорони<br>
+                                                                                                    30.03.1994<br>
+                                                                                            </td>
+                        </tr>
+                                                <tr>
+                            <td>Дата державної реєстрації обмеження</td>
+                            <td>
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>Строк дії обмеження</td>
+                            <td>
+                                                                    безстроково
+                                                            </td>
+                        </tr>
+                        </tbody>
+                                                                                <thead>
+                        <tr>
+                            <td colspan="2">
+                                <div class="font-bold">
+                                    Відомості про обмеження у використанні земельної ділянки
+                                </div>
+                            </td>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Вид обмеження у використанні земельної ділянки</td>
+                            <td>Охоронна зона навколо інженерних комунікацій</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Площа земельної ділянки (її частини), на яку поширюється дія обмеження
+                            </td>
+                            <td>
+                                                                        0.0200
+
+                                    га
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Підстава для виникнення обмеження у використанні земельної ділянки
+                            </td>
+                            <td>
+                                Закон<br>
+                                                                    Про 
+затвердження Єдиних правил ремонту і утримання автомобільних доріг, 
+вулиць, залізничних переїздів, правил користування ними та охорони<br>
+                                                                                                    30.03.1994<br>
+                                                                                            </td>
+                        </tr>
+                                                <tr>
+                            <td>Дата державної реєстрації обмеження</td>
+                            <td>
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>Строк дії обмеження</td>
+                            <td>
+                                                                    безстроково
+                                                            </td>
+                        </tr>
+                        </tbody>
+                                                                                <thead>
+                        <tr>
+                            <td colspan="2">
+                                <div class="font-bold">
+                                    Відомості про обмеження у використанні земельної ділянки
+                                </div>
+                            </td>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Вид обмеження у використанні земельної ділянки</td>
+                            <td>Охоронна зона навколо інженерних комунікацій</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Площа земельної ділянки (її частини), на яку поширюється дія обмеження
+                            </td>
+                            <td>
+                                                                        0.0595
+
+                                    га
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Підстава для виникнення обмеження у використанні земельної ділянки
+                            </td>
+                            <td>
+                                Закон<br>
+                                                                    Про 
+затвердження Єдиних правил ремонту і утримання автомобільних доріг, 
+вулиць, залізничних переїздів, правил користування ними та охорони<br>
+                                                                                                    30.03.1994<br>
+                                                                                            </td>
+                        </tr>
+                                                <tr>
+                            <td>Дата державної реєстрації обмеження</td>
+                            <td>
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>Строк дії обмеження</td>
+                            <td>
+                                                                    безстроково
+                                                            </td>
+                        </tr>
+                        </tbody>
+                                                                                <thead>
+                        <tr>
+                            <td colspan="2">
+                                <div class="font-bold">
+                                    Відомості про обмеження у використанні земельної ділянки
+                                </div>
+                            </td>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Вид обмеження у використанні земельної ділянки</td>
+                            <td>Охоронна зона навколо інженерних комунікацій</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Площа земельної ділянки (її частини), на яку поширюється дія обмеження
+                            </td>
+                            <td>
+                                                                        0.2911
+
+                                    га
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Підстава для виникнення обмеження у використанні земельної ділянки
+                            </td>
+                            <td>
+                                Закон<br>
+                                                                    Про 
+затвердження Єдиних правил ремонту і утримання автомобільних доріг, 
+вулиць, залізничних переїздів, правил користування ними та охорони<br>
+                                                                                                    30.03.1994<br>
+                                                                                            </td>
+                        </tr>
+                                                <tr>
+                            <td>Дата державної реєстрації обмеження</td>
+                            <td>
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>Строк дії обмеження</td>
+                            <td>
+                                                                    безстроково
+                                                            </td>
+                        </tr>
+                        </tbody>
+                                                                                <thead>
+                        <tr>
+                            <td colspan="2">
+                                <div class="font-bold">
+                                    Відомості про обмеження у використанні земельної ділянки
+                                </div>
+                            </td>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Вид обмеження у використанні земельної ділянки</td>
+                            <td>Охоронна зона навколо інженерних комунікацій</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Площа земельної ділянки (її частини), на яку поширюється дія обмеження
+                            </td>
+                            <td>
+                                                                        0.0444
+
+                                    га
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Підстава для виникнення обмеження у використанні земельної ділянки
+                            </td>
+                            <td>
+                                Закон<br>
+                                                                    Про 
+затвердження Єдиних правил ремонту і утримання автомобільних доріг, 
+вулиць, залізничних переїздів, правил користування ними та охорони<br>
+                                                                                                    30.03.1994<br>
+                                                                                            </td>
+                        </tr>
+                                                <tr>
+                            <td>Дата державної реєстрації обмеження</td>
+                            <td>
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>Строк дії обмеження</td>
+                            <td>
+                                                                    безстроково
+                                                            </td>
+                        </tr>
+                        </tbody>
+                                                                                <thead>
+                        <tr>
+                            <td colspan="2">
+                                <div class="font-bold">
+                                    Відомості про обмеження у використанні земельної ділянки
+                                </div>
+                            </td>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Вид обмеження у використанні земельної ділянки</td>
+                            <td>Охоронна зона навколо інженерних комунікацій</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Площа земельної ділянки (її частини), на яку поширюється дія обмеження
+                            </td>
+                            <td>
+                                                                        0.1099
+
+                                    га
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Підстава для виникнення обмеження у використанні земельної ділянки
+                            </td>
+                            <td>
+                                Закон<br>
+                                                                    Про 
+затвердження Єдиних правил ремонту і утримання автомобільних доріг, 
+вулиць, залізничних переїздів, правил користування ними та охорони<br>
+                                                                                                    30.03.1994<br>
+                                                                                            </td>
+                        </tr>
+                                                <tr>
+                            <td>Дата державної реєстрації обмеження</td>
+                            <td>
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>Строк дії обмеження</td>
+                            <td>
+                                                                    безстроково
+                                                            </td>
+                        </tr>
+                        </tbody>
+                                                                                <thead>
+                        <tr>
+                            <td colspan="2">
+                                <div class="font-bold">
+                                    Відомості про обмеження у використанні земельної ділянки
+                                </div>
+                            </td>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Вид обмеження у використанні земельної ділянки</td>
+                            <td>Охоронна зона навколо інженерних комунікацій</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Площа земельної ділянки (її частини), на яку поширюється дія обмеження
+                            </td>
+                            <td>
+                                                                        0.0278
+
+                                    га
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Підстава для виникнення обмеження у використанні земельної ділянки
+                            </td>
+                            <td>
+                                Закон<br>
+                                                                    Про 
+затвердження Єдиних правил ремонту і утримання автомобільних доріг, 
+вулиць, залізничних переїздів, правил користування ними та охорони<br>
+                                                                                                    30.03.1994<br>
+                                                                                            </td>
+                        </tr>
+                                                <tr>
+                            <td>Дата державної реєстрації обмеження</td>
+                            <td>
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>Строк дії обмеження</td>
+                            <td>
+                                                                    безстроково
+                                                            </td>
+                        </tr>
+                        </tbody>
+                                                                                <thead>
+                        <tr>
+                            <td colspan="2">
+                                <div class="font-bold">
+                                    Відомості про обмеження у використанні земельної ділянки
+                                </div>
+                            </td>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Вид обмеження у використанні земельної ділянки</td>
+                            <td>Охоронна зона навколо інженерних комунікацій</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Площа земельної ділянки (її частини), на яку поширюється дія обмеження
+                            </td>
+                            <td>
+                                                                        0.1226
+
+                                    га
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Підстава для виникнення обмеження у використанні земельної ділянки
+                            </td>
+                            <td>
+                                Закон<br>
+                                                                    Про 
+затвердження Єдиних правил ремонту і утримання автомобільних доріг, 
+вулиць, залізничних переїздів, правил користування ними та охорони<br>
+                                                                                                    30.03.1994<br>
+                                                                                            </td>
+                        </tr>
+                                                <tr>
+                            <td>Дата державної реєстрації обмеження</td>
+                            <td>
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>Строк дії обмеження</td>
+                            <td>
+                                                                    безстроково
+                                                            </td>
+                        </tr>
+                        </tbody>
+                                                                                <thead>
+                        <tr>
+                            <td colspan="2">
+                                <div class="font-bold">
+                                    Відомості про обмеження у використанні земельної ділянки
+                                </div>
+                            </td>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Вид обмеження у використанні земельної ділянки</td>
+                            <td>Охоронна зона навколо інженерних комунікацій</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Площа земельної ділянки (її частини), на яку поширюється дія обмеження
+                            </td>
+                            <td>
+                                                                        0.0903
+
+                                    га
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Підстава для виникнення обмеження у використанні земельної ділянки
+                            </td>
+                            <td>
+                                Закон<br>
+                                                                    Про 
+затвердження Єдиних правил ремонту і утримання автомобільних доріг, 
+вулиць, залізничних переїздів, правил користування ними та охорони<br>
+                                                                                                    30.03.1994<br>
+                                                                                            </td>
+                        </tr>
+                                                <tr>
+                            <td>Дата державної реєстрації обмеження</td>
+                            <td>
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>Строк дії обмеження</td>
+                            <td>
+                                                                    безстроково
+                                                            </td>
+                        </tr>
+                        </tbody>
+                                                                                <thead>
+                        <tr>
+                            <td colspan="2">
+                                <div class="font-bold">
+                                    Відомості про обмеження у використанні земельної ділянки
+                                </div>
+                            </td>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Вид обмеження у використанні земельної ділянки</td>
+                            <td>Охоронна зона навколо інженерних комунікацій</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Площа земельної ділянки (її частини), на яку поширюється дія обмеження
+                            </td>
+                            <td>
+                                                                        0.0054
+
+                                    га
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Підстава для виникнення обмеження у використанні земельної ділянки
+                            </td>
+                            <td>
+                                Закон<br>
+                                                                    Про 
+затвердження Єдиних правил ремонту і утримання автомобільних доріг, 
+вулиць, залізничних переїздів, правил користування ними та охорони<br>
+                                                                                                    30.03.1994<br>
+                                                                                            </td>
+                        </tr>
+                                                <tr>
+                            <td>Дата державної реєстрації обмеження</td>
+                            <td>
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>Строк дії обмеження</td>
+                            <td>
+                                                                    безстроково
+                                                            </td>
+                        </tr>
+                        </tbody>
+                                                                                <thead>
+                        <tr>
+                            <td colspan="2">
+                                <div class="font-bold">
+                                    Відомості про обмеження у використанні земельної ділянки
+                                </div>
+                            </td>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Вид обмеження у використанні земельної ділянки</td>
+                            <td>Охоронна зона навколо інженерних комунікацій</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Площа земельної ділянки (її частини), на яку поширюється дія обмеження
+                            </td>
+                            <td>
+                                                                        0.0412
+
+                                    га
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Підстава для виникнення обмеження у використанні земельної ділянки
+                            </td>
+                            <td>
+                                Закон<br>
+                                                                    Про 
+затвердження Єдиних правил ремонту і утримання автомобільних доріг, 
+вулиць, залізничних переїздів, правил користування ними та охорони<br>
+                                                                                                    30.03.1994<br>
+                                                                                            </td>
+                        </tr>
+                                                <tr>
+                            <td>Дата державної реєстрації обмеження</td>
+                            <td>
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>Строк дії обмеження</td>
+                            <td>
+                                                                    безстроково
+                                                            </td>
+                        </tr>
+                        </tbody>
+                                                                                <thead>
+                        <tr>
+                            <td colspan="2">
+                                <div class="font-bold">
+                                    Відомості про обмеження у використанні земельної ділянки
+                                </div>
+                            </td>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Вид обмеження у використанні земельної ділянки</td>
+                            <td>Охоронна зона навколо інженерних комунікацій</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Площа земельної ділянки (її частини), на яку поширюється дія обмеження
+                            </td>
+                            <td>
+                                                                        0.0014
+
+                                    га
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Підстава для виникнення обмеження у використанні земельної ділянки
+                            </td>
+                            <td>
+                                Закон<br>
+                                                                    Про 
+затвердження Єдиних правил ремонту і утримання автомобільних доріг, 
+вулиць, залізничних переїздів, правил користування ними та охорони<br>
+                                                                                                    30.03.1994<br>
+                                                                                            </td>
+                        </tr>
+                                                <tr>
+                            <td>Дата державної реєстрації обмеження</td>
+                            <td>
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>Строк дії обмеження</td>
+                            <td>
+                                                                    безстроково
+                                                            </td>
+                        </tr>
+                        </tbody>
+                                                                                <thead>
+                        <tr>
+                            <td colspan="2">
+                                <div class="font-bold">
+                                    Відомості про обмеження у використанні земельної ділянки
+                                </div>
+                            </td>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td>Вид обмеження у використанні земельної ділянки</td>
+                            <td>Охоронна зона навколо інженерних комунікацій</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Площа земельної ділянки (її частини), на яку поширюється дія обмеження
+                            </td>
+                            <td>
+                                                                        0.0113
+
+                                    га
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Підстава для виникнення обмеження у використанні земельної ділянки
+                            </td>
+                            <td>
+                                Закон<br>
+                                                                    Про 
+затвердження Єдиних правил ремонту і утримання автомобільних доріг, 
+вулиць, залізничних переїздів, правил користування ними та охорони<br>
+                                                                                                    30.03.1994<br>
+                                                                                            </td>
+                        </tr>
+                                                <tr>
+                            <td>Дата державної реєстрації обмеження</td>
+                            <td>
+                                                            </td>
+                        </tr>
+                        <tr>
+                            <td>Строк дії обмеження</td>
+                            <td>
+                                                                    безстроково
+                                                            </td>
+                        </tr>
+                        </tbody>
+                                                                            </table>
+</div>
+<div class="bg-muted b-r-md p-3">
+    <em class="ml-1">
+        Доступ до відомостей Державного земельного кадастру про координати поворотних точок меж земельної ділянки в
+        умовах воєнного стану в Україні та протягом одного місяця з дня його припинення або скасування не надається.
+    </em>
+</div>                                            </div>
+                </div>
+            </div>
+        </div>
+                    <div class="modal fade" data-backdrop="static" id="showCadPlanDialog" tabindex="-1" aria-labelledby="showCadPlanDialogLabel" style="display: none;" aria-hidden="true">
+                <div class="modal-dialog modal-lg" role="document">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h4 class="modal-title" id="showCadPlanDialogLabel">Зображення кадастрового плану</h4>
+                            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                                <span aria-hidden="true">×</span>
+                            </button>
+                        </div>
+                        <div class="modal-body d-flex justify-content-center">
+                            <img class="cad-plan-image" alt="Зображення кадастрового плану" src="2_files/38620655_51035443.png" data-src="/land/38620655/cadplan">
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-secondary" data-dismiss="modal">Закрити</button>
+                            <a class="btn btn-primary" href="http://readonly.dzk.gov.ua/land/38620655/cadplan">Зберегти зображення</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+                            <div class="modal fade show" data-backdrop="static" id="showExplicationOfLandsDialog" tabindex="-1" aria-labelledby="showExplicationOfLandsLabel" style="display: block; padding-right: 17px;" aria-modal="true" role="dialog">
+                <div class="modal-dialog modal-xl" role="document">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h4 class="modal-title" id="showExplicationOfLandsLabel">Експлікація земельних угідь</h4>
+                            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                                <span aria-hidden="true">×</span>
+                            </button>
+                        </div>
+                        <div class="modal-body">
+                            <table class="table table-bordered">
+    <tbody><tr><td rowspan="2" class="text-center">Всього земель, га</td>
+                                                <td colspan="4" class="text-center">У тому числі за земельними угіддями, га:</td></tr>
+        <tr>
+                    <td class="text-center">Землі під будівлями та спорудами промислових підприємств</td>
+                    <td class="text-center">Землі під будівлями та спорудами промислових підприємств</td>
+                    <td class="text-center">Землі під будівлями та спорудами промислових підприємств</td>
+                    <td class="text-center">Землі під будівлями та спорудами промислових підприємств</td>
+                </tr><tr><td class="text-center">1</td>
+                    <td class="text-center">2</td>
+                    <td class="text-center">3</td>
+                    <td class="text-center">4</td>
+                    <td class="text-center">5</td>
+                </tr>
+        <tr><td rowspan="37" class="text-center">Площа земельної ділянки, га
+                    <br>6.3533
+                            </td><td class="text-center">4.2396</td>
+                    <td class="text-center">0.1554</td>
+                    <td class="text-center">0.1382</td>
+                    <td class="text-center">0.1370</td>
+                </tr>
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+            <tr><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td></tr>
+                <tr><td class="text-center">6</td><td class="text-center">7</td><td class="text-center">8</td><td class="text-center">9</td></tr>
+                <tr><td class="text-center">0.1351</td><td class="text-center">0.1309</td><td class="text-center">0.1202</td><td class="text-center">0.0540</td></tr>
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                        <tr><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td></tr>
+                <tr><td class="text-center">10</td><td class="text-center">11</td><td class="text-center">12</td><td class="text-center">13</td></tr>
+                <tr><td class="text-center">0.0523</td><td class="text-center">0.0347</td><td class="text-center">0.0305</td><td class="text-center">0.0255</td></tr>
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                        <tr><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td></tr>
+                <tr><td class="text-center">14</td><td class="text-center">15</td><td class="text-center">16</td><td class="text-center">17</td></tr>
+                <tr><td class="text-center">0.0223</td><td class="text-center">0.0172</td><td class="text-center">0.0166</td><td class="text-center">0.0149</td></tr>
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                        <tr><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td></tr>
+                <tr><td class="text-center">18</td><td class="text-center">19</td><td class="text-center">20</td><td class="text-center">21</td></tr>
+                <tr><td class="text-center">0.0096</td><td class="text-center">0.0076</td><td class="text-center">0.0068</td><td class="text-center">0.0067</td></tr>
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                        <tr><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td></tr>
+                <tr><td class="text-center">22</td><td class="text-center">23</td><td class="text-center">24</td><td class="text-center">25</td></tr>
+                <tr><td class="text-center">0.0062</td><td class="text-center">0.0056</td><td class="text-center">0.0055</td><td class="text-center">0.0055</td></tr>
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                        <tr><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td></tr>
+                <tr><td class="text-center">26</td><td class="text-center">27</td><td class="text-center">28</td><td class="text-center">29</td></tr>
+                <tr><td class="text-center">0.0048</td><td class="text-center">0.0043</td><td class="text-center">0.0041</td><td class="text-center">0.0037</td></tr>
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                        <tr><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td></tr>
+                <tr><td class="text-center">30</td><td class="text-center">31</td><td class="text-center">32</td><td class="text-center">33</td></tr>
+                <tr><td class="text-center">0.0024</td><td class="text-center">0.0023</td><td class="text-center">0.0022</td><td class="text-center">0.0020</td></tr>
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                        <tr><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td></tr>
+                <tr><td class="text-center">34</td><td class="text-center">35</td><td class="text-center">36</td><td class="text-center">37</td></tr>
+                <tr><td class="text-center">0.0020</td><td class="text-center">0.0018</td><td class="text-center">0.0015</td><td class="text-center">0.0013</td></tr>
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                        <tr><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td></tr>
+                <tr><td class="text-center">38</td><td class="text-center">39</td><td class="text-center">40</td><td class="text-center">41</td></tr>
+                <tr><td class="text-center">0.0011</td><td class="text-center">0.2485</td><td class="text-center">0.2539</td><td class="text-center">0.1505</td></tr>
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                        <tr><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td></tr>
+                <tr><td class="text-center">42</td><td class="text-center">43</td><td class="text-center">44</td><td class="text-center">45</td></tr>
+                <tr><td class="text-center">0.0722</td><td class="text-center">0.0495</td><td class="text-center">0.0258</td><td class="text-center">0.0191</td></tr>
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                        <tr><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td></tr>
+                <tr><td class="text-center">46</td><td class="text-center">47</td><td class="text-center">48</td><td class="text-center">49</td></tr>
+                <tr><td class="text-center">0.0148</td><td class="text-center">0.0515</td><td class="text-center">0.0142</td><td class="text-center">0.0263</td></tr>
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                    <tr><td class="text-center">Землі під будівлями та спорудами промислових підприємств</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+            <tr><td class="text-center">50</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+            <tr><td class="text-center">0.0155</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+            </tbody></table>                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-secondary" data-dismiss="modal">Закрити</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+
+                                        <div class="footer">
+                    <div class="text-muted">
+                        © НКС 2025 Служба технічної підтримки Центру ДЗК – 044 454 02 83 Гаряча
+                        лінія Держгеокадастру – 0 800 300 808
+                    </div>
+                </div>
+                    </div>
+    </div>
+    <div class="modal fade bd-example-modal-lg" id="changePasswordDialog" tabindex="-1" role="dialog" aria-labelledby="changePasswordDialogTitle" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4 class="modal-title" id="changePasswordDialogTitle">Зміна паролю облікового запису</h4>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">×</span>
+                    </button>
+                </div>
+                <div class="modal-body ibox-content">
+                    <div class="sk-spinner sk-spinner-wave">
+    <div class="sk-rect1"></div>
+    <div class="sk-rect2"></div>
+    <div class="sk-rect3"></div>
+    <div class="sk-rect4"></div>
+    <div class="sk-rect5"></div>
+</div>
+                    <div id="changePasswordDialogBody"></div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" id="changePasswordDialogSaveAction">Зберегти</button>
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Закрити</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script type="application/javascript">
+    const EU_SIGN_PROXY_PASS = '/ecp_proxy';
+</script>
+            <script src="2_files/runtime.8db96f74.js" defer="defer"></script><script src="2_files/692.7313a3a1.js" defer="defer"></script><script src="2_files/754.9d456129.js" defer="defer"></script><script src="2_files/bootstrap.43b37cfc.js" defer="defer"></script>
+
+    <script src="2_files/881.efbc9201.js" defer="defer"></script><script src="2_files/88.06a0b440.js" defer="defer"></script><script src="2_files/613.d5be0903.js" defer="defer"></script><script src="2_files/521.e3bda4ef.js" defer="defer"></script><script src="2_files/app.0dcafbf8.js" defer="defer"></script>
+
+    <script src="2_files/520.2bc2b00e.js" defer="defer"></script><script src="2_files/land-info.3da03ccd.js" defer="defer"></script>
+
+<div class="modal-backdrop fade show"></div></body></html>

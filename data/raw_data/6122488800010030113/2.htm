@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="uk"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>НКС | Земельні ділянки</title>
+                    <link rel="stylesheet" href="2_files/bootstrap.2b8c0904.css">
+        <!--suppress CssUnusedSymbol -->
+        <style>
+            .form-input-placeholder::placeholder {
+                color: rgba(173, 181, 189, 1);
+                opacity: 1;
+            }
+        </style>
+    
+
+    <link rel="stylesheet" href="2_files/land-info.61882e58.css">
+</head>
+<body class="modal-open" style="padding-right: 17px;">
+    <div id="wrapper">
+                <nav class="navbar-default navbar-static-side" role="navigation">
+    <div class="sidebar-collapse">
+        <ul class="nav metismenu" id="side-menu">
+            <li class="nav-header">
+                <div class="profile-element text-center overflow-hidden">
+                    <img src="2_files/logo.png" class="logo-image mr-2" alt="Logo">
+                    <div class="logo-element inline">НКС</div>
+                </div>
+                <div class="logo-element">НКС</div>
+            </li>
+                                        <li class="active">
+                    <a href="http://readonly.dzk.gov.ua/land" data-title="Земельні ділянки">
+                        <i class="fa fa-th-large" aria-hidden="true"></i>
+                        <span class="nav-label">Земельні ділянки</span>
+                    </a>
+                </li>
+                                                    <li>
+                    <a href="http://readonly.dzk.gov.ua/reclamation" data-title="Меліоративні мережі">
+                        <i class="fa fa-recycle" aria-hidden="true"></i>
+                        <span class="nav-label">Меліоративні мережі</span>
+                    </a>
+                </li>
+                                                    <li>
+                    <a href="http://readonly.dzk.gov.ua/restriction" data-title="Обмеження у використанні земель">
+                        <i class="fa fa-registered" aria-hidden="true"></i>
+                        <span class="nav-label">Обмеження</span>
+                    </a>
+                </li>
+                                                <li>
+                <a href="http://readonly.dzk.gov.ua/notification" data-title="Повідомлення">
+                    <i class="fa fa-info-circle" aria-hidden="true"></i>
+                    <span class="nav-label">Повідомлення</span>
+                                            <span class="label label-info float-right">1</span>
+                                    </a>
+            </li>
+            <li>
+                <a href="http://readonly.dzk.gov.ua/help" data-title="Довідка">
+                    <i class="fa fa-question-circle" aria-hidden="true"></i>
+                    <span class="nav-label">Довідка</span>
+                </a>
+            </li>
+                            <li>
+                    <a href="http://readonly.dzk.gov.ua/public-map" target="_blank" data-title="Карта" onclick="document.querySelectorAll('.navbar-default .nav > li > a:focus').forEach(function(element) { element.blur(); });">
+                        <i class="fa fa-map" aria-hidden="true"></i>
+                        <span class="nav-label">Карта</span>
+                    </a>
+                </li>
+                        <li>
+                <a href="#" data-title="Налаштування">
+                    <i class="fa fa-cogs" aria-hidden="true"></i>
+                    <span class="nav-label">Налаштування</span>
+                    <span class="fa arrow"></span>
+                </a>
+                <ul class="nav nav-second-level collapse">
+                    <li>
+                        <a href="http://readonly.dzk.gov.ua/account" data-title="Обліковий запис">Обліковий запис</a>
+                    </li>
+                    <li>
+                        <a href="http://readonly.dzk.gov.ua/cert" data-title="Сертифікат користувача">Сертифікат</a>
+                    </li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+</nav>
+        <div id="page-wrapper" class="gray-bg">
+                        <div class="row border-bottom">
+                <nav class="navbar navbar-static-top" role="navigation" style="margin-bottom: 0">
+                    <div class="navbar-header">
+                        <a class="navbar-minimalize minimalize-styl-2 btn btn-primary " href="#">
+                            <i class="fa fa-bars"></i>
+                        </a>
+                    </div>
+                    <ul class="nav navbar-top-links navbar-right">
+                        <li class="dropdown">
+                            <a class="dropdown-toggle count-info" data-toggle="dropdown" href="#" aria-expanded="false">
+                                <i class="fa fa-user-o" aria-hidden="true"></i> Святослав
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a href="#" class="dropdown-item" data-toggle="modal" data-target="#changePasswordDialog">
+                                        <i class="fa fa-key fa-fw" aria-hidden="true"></i> Зміна паролю
+                                    </a>
+                                </li>
+                                <li class="dropdown-divider"></li>
+                                <li>
+                                    <a href="http://readonly.dzk.gov.ua/account" class="dropdown-item">
+                                        <i class="fa fa-address-card-o fa-fw" aria-hidden="true"></i> Обліковий запис
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="http://readonly.dzk.gov.ua/cert" class="dropdown-item">
+                                        <i class="fa fa-certificate fa-fw" aria-hidden="true"></i> Сертифікат
+                                    </a>
+                                </li>
+                                                            </ul>
+                        </li>
+                        <li class="dropdown">
+                            <a class="count-info" href="http://readonly.dzk.gov.ua/notification">
+                                <i class="fa fa-bell"></i>
+                                                                    <span class="label label-primary">1</span>
+                                                            </a>
+                        </li>
+                        <li>
+                            <a href="http://readonly.dzk.gov.ua/logout">
+                                <i class="fa fa-sign-out"></i> Вийти                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+
+                            <div class="row wrapper border-bottom white-bg page-heading">
+        <div class="col-sm-12">
+            <h2>Земельні ділянки</h2>
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item">
+                    <a href="http://readonly.dzk.gov.ua/land">Пошукові фільтри</a>
+                </li>
+                <li class="breadcrumb-item active">
+                                            <strong>6122488800:01:003:0113</strong>
+                                    </li>
+            </ol>
+        </div>
+    </div>
+
+                            <div class="wrapper wrapper-content">
+        <div class="row">
+            <div class="col">
+                <div class="ibox" id="iBoxInfo">
+                    <div class="ibox-title">
+                        <h5>Відомості про земельну ділянку</h5>
+                        <div class="ibox-tools">
+                            <a class="fullscreen-link">
+                                <i class="fa fa-window-maximize" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="ibox-content">
+                        <div class="sk-spinner sk-spinner-wave">
+    <div class="sk-rect1"></div>
+    <div class="sk-rect2"></div>
+    <div class="sk-rect3"></div>
+    <div class="sk-rect4"></div>
+    <div class="sk-rect5"></div>
+</div>                                                                            <p>
+                                                                        
+                                                                        
+                                                                        
+        <button class="btn btn-default" data-toggle="modal" data-target="#showCadPlanDialog" title="Зображення кадастрового плану">
+                                    <i class="fa fa-file-image-o" aria-hidden="true"></i>
+                                    Кадастровий план
+                                </button>
+                                <button class="btn btn-default" data-toggle="modal" data-target="#showExplicationOfLandsDialog" title="Експлікація земельних угідь">
+                                    <i class="fa fa-file-text-o" aria-hidden="true"></i>
+                                    Експлікація земельних угідь
+                                </button>
+                                                                    <a class="btn btn-white btn-bitbucket" href="http://readonly.dzk.gov.ua/public-map?cadnum=6122488800:01:003:0113" title="Земельна ділянка на кадастровій карті" target="_blank">
+                                        <i class="fa fa-map-marker" aria-hidden="true"></i>
+                                        Карта
+                                    </a>
+                                                                <button class="btn btn-default copy-action" title="Копіювати" data-clipboard-target="#landInfoData">
+                                    <i class="fa fa-files-o" aria-hidden="true"></i>
+                                </button>
+                                <button class="btn btn-default" title="Завантажити в форматі PDF" id="landInfoPdf" data-url="/land/21077190/pdf">
+                                    <i class="fa fa-file-pdf-o" aria-hidden="true"></i>
+                                </button>
+                            </p>
+                            <div id="landInfoData">
+                                    <table class="table table-bordered">
+                    <thead>
+            <tr>
+                <td colspan="2">
+                    <div class="font-bold">Відомості про земельну ділянку</div>
+                </td>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>Кадастровий номер</td>
+                <td>6122488800:01:003:0113</td>
+            </tr>
+            <tr>
+                <td>Адреса зем. ділянки</td>
+                <td>Тернопільська область, Збаразький район, на території Черниховецької сільської ради</td>
+            </tr>
+            <tr>
+                <td>Категорія земель</td>
+                <td>Землі сільськогосподарського призначення</td>
+            </tr>
+                                                            <tr>
+                <td>Цільове призначення</td>
+                <td>01.01 Для ведення товарного сільськогосподарського виробництва</td>
+            </tr>
+            <tr>
+                <td>Площа</td>
+                <td>    1.4508
+
+                                                    га
+                        </td>
+            </tr>
+                                                                        
+                                                            <tr>
+                <td colspan="2">Нормативна грошова оцінка</td>
+            </tr>
+            <tr>
+                <td>Значення, гривень</td>
+                <td>
+                                            81504.75
+                                    </td>
+            </tr>
+            <tr>
+                <td>Дата оцінки земель</td>
+                <td>
+                                            06.06.2025
+                                    </td>
+            </tr>
+            </tbody>
+            <thead>
+            <tr>
+                <td colspan="2">
+                    <div class="font-bold">Відомості про державну реєстрацію земельної ділянки</div>
+                </td>
+            </tr>
+            </thead>
+            <tbody>
+                            <tr>
+                    <td>Інформація про документацію із землеустрою, на підставі якої здійснена державна реєстрація
+                        земельної ділянки
+                    </td>
+                    <td>
+                                                                        
+                                                Технічна документація із
+ землеустрою щодо поділу та об'єднання земельних ділянок,
+                                        05.05.2015;<br>
+                                                                        
+                                                                        
+                        ДП"Тернопільський науково-дослідний та проектний
+ інститут землеустрою"                                            </td>
+                </tr>
+                        <tr>
+                <td>Орган, який зареєстрував земельну ділянку</td>
+                <td>
+                                            Відділ Держземагентства у Збаразькому районі
+                                    </td>
+            </tr>
+            <tr>
+                <td>Дата державної реєстрації земельної ділянки</td>
+                <td>
+                                            25.05.2015
+                                    </td>
+            </tr>
+            </tbody>
+                            <thead>
+                <tr>
+                    <td colspan="2">
+                        <div class="font-bold">Відомості про суб’єкта права власності на земельну ділянку</div>
+                    </td>
+                </tr>
+                </thead>
+                <tbody>
+                                    <tr>
+                        <td>Вид права</td>
+                        <td>Право власності</td>
+                    </tr>
+                    <tr>
+                        <td colspan="2">Інформація про власників (користувачів) земельної ділянки</td>
+                    </tr>
+                    <tr>
+                        <td>
+                                                            Прізвище, ім'я та по батькові
+                                                    </td>
+                        <td>
+                            Кривокульська
+                                                            Надія
+                                Михайлівна
+                                                    </td>
+                    </tr>
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                        <tr>
+                            <td>Частка у спільній власності</td>
+                            <td>1/1</td>
+                        </tr>
+                                        <tr>
+                        <td>Документ, який є підставою для виникнення права</td>
+                        <td>
+                                                    </td>
+                    </tr>
+                    <tr>
+                        <td>Документ, що посвідчує право</td>
+                        <td>
+                                                    </td>
+                    </tr>
+                    <tr>
+                        <td colspan="2">
+                            Відомості про державну реєстрацію речового права на нерухоме майно
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Дата державної реєстрації речового права на нерухоме майно</td>
+                        <td>
+                                                            15.06.2015
+                                                    </td>
+                    </tr>
+                    <tr>
+                        <td>Реєстраційний номер земельної ділянки у Державному реєстрі прав</td>
+                        <td>10031716</td>
+                    </tr>
+                    <tr>
+                        <td>Відомості про орган державної реєстрації прав</td>
+                        <td>Збаразька державна нотаріальна контора, Збаразький районний нотаріальний округ</td>
+                    </tr>
+                                </tbody>
+                                        <thead>
+                <tr>
+                    <td colspan="2">
+                        <div class="font-bold">Відомості про оренду, суборенду</div>
+                    </td>
+                </tr>
+                </thead>
+                <tbody>
+                                    <tr>
+                        <td colspan="2">
+                                                            Орендар
+                                                    </td>
+                    </tr>
+                    <tr>
+                        <td>Прізвище, ім'я та по батькові/Найменування</td>
+                        <td>
+                            СЕЛЯНСЬКЕ (ФЕРМЕРСЬКЕ) ГОСПОДАРСТВО "КОЛОСОК" ( СФГ "КОЛОСОК" )
+                                                    </td>
+                    </tr>
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                        
+                                                                <tr>
+                            <td>Код ЄДРПОУ</td>
+                            <td>14044641</td>
+                        </tr>
+                                                                        
+                                                                        
+                                                                        
+                                            <tr>
+                        <td>
+                                                            Площа земельної ділянки, переданої в оренду
+                                                    </td>
+                        <td>
+                                                                1.4508
+
+                                                                    га
+                                                                                    </td>
+                    </tr>
+                    <tr>
+                        <td>Орган, що здійснив державну реєстрацію речового права</td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Дата державної реєстрації речового права</td>
+                        <td>
+                                                            21.06.2019
+                                                    </td>
+                    </tr>
+                    <tr>
+                        <td>Строк дії речового права</td>
+                        <td>10 років</td>
+                    </tr>
+                                                    </tbody>
+                                        <thead>
+                <tr>
+                    <td colspan="2">
+                        <div class="font-bold">Відомості про обмеження у використанні земельної ділянки</div>
+                    </td>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td colspan="2">Відомості про обмеження у використанні земельної ділянки, встановлені Порядком
+                        ведення Державного земельного кадастру, затвердженого Постановою Кабінету міністрів України
+                        від 17.10.2012 № 1051, не зареєстровані.
+                    </td>
+                </tr>
+                </tbody>
+                                        </table>
+</div>
+<div class="bg-muted b-r-md p-3">
+    <em class="ml-1">
+        Доступ до відомостей Державного земельного кадастру про координати поворотних точок меж земельної ділянки в
+        умовах воєнного стану в Україні та протягом одного місяця з дня його припинення або скасування не надається.
+    </em>
+</div>                                            </div>
+                </div>
+            </div>
+        </div>
+                    <div class="modal fade" data-backdrop="static" id="showCadPlanDialog" tabindex="-1" role="dialog" aria-labelledby="showCadPlanDialogLabel" aria-hidden="true">
+                <div class="modal-dialog modal-lg" role="document">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h4 class="modal-title" id="showCadPlanDialogLabel">Зображення кадастрового плану</h4>
+                            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                                <span aria-hidden="true">×</span>
+                            </button>
+                        </div>
+                        <div class="modal-body d-flex justify-content-center">
+                            <img class="cad-plan-image" alt="Зображення кадастрового плану" src="" data-src="/land/21077190/cadplan">
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-secondary" data-dismiss="modal">Закрити</button>
+                            <a class="btn btn-primary" href="http://readonly.dzk.gov.ua/land/21077190/cadplan">Зберегти зображення</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+                            <div class="modal fade show" data-backdrop="static" id="showExplicationOfLandsDialog" tabindex="-1" role="dialog" aria-labelledby="showExplicationOfLandsLabel" style="padding-right: 17px; display: block;" aria-modal="true">
+                <div class="modal-dialog modal-xl" role="document">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h4 class="modal-title" id="showExplicationOfLandsLabel">Експлікація земельних угідь</h4>
+                            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                                <span aria-hidden="true">×</span>
+                            </button>
+                        </div>
+                        <div class="modal-body">
+                            <table class="table table-bordered">
+    <tbody><tr><td rowspan="2" class="text-center">Всього земель, га</td>
+            <td colspan="1" class="text-center">У тому числі за земельними угіддями, га:</td></tr>
+        <tr>
+                    <td class="text-center">Рілля</td>
+                </tr><tr><td class="text-center">1</td>
+                    <td class="text-center">2</td>
+                </tr>
+        <tr><td class="text-center">Площа земельної ділянки, га
+                    <br>1.4508
+                </td>
+                    <td class="text-center">1.4508</td>
+                </tr>
+    </tbody></table>                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-secondary" data-dismiss="modal">Закрити</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+
+                                        <div class="footer">
+                    <div class="text-muted">
+                        © НКС 2025 Служба технічної підтримки Центру ДЗК – 044 454 02 83 Гаряча
+                        лінія Держгеокадастру – 0 800 300 808
+                    </div>
+                </div>
+                    </div>
+    </div>
+    <div class="modal fade bd-example-modal-lg" id="changePasswordDialog" tabindex="-1" role="dialog" aria-labelledby="changePasswordDialogTitle" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4 class="modal-title" id="changePasswordDialogTitle">Зміна паролю облікового запису</h4>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">×</span>
+                    </button>
+                </div>
+                <div class="modal-body ibox-content">
+                    <div class="sk-spinner sk-spinner-wave">
+    <div class="sk-rect1"></div>
+    <div class="sk-rect2"></div>
+    <div class="sk-rect3"></div>
+    <div class="sk-rect4"></div>
+    <div class="sk-rect5"></div>
+</div>
+                    <div id="changePasswordDialogBody"></div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" id="changePasswordDialogSaveAction">Зберегти</button>
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Закрити</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script type="application/javascript">
+    const EU_SIGN_PROXY_PASS = '/ecp_proxy';
+</script>
+            <script src="2_files/runtime.8db96f74.js" defer="defer"></script><script src="2_files/692.7313a3a1.js" defer="defer"></script><script src="2_files/754.9d456129.js" defer="defer"></script><script src="2_files/bootstrap.43b37cfc.js" defer="defer"></script>
+
+    <script src="2_files/881.efbc9201.js" defer="defer"></script><script src="2_files/88.06a0b440.js" defer="defer"></script><script src="2_files/613.d5be0903.js" defer="defer"></script><script src="2_files/521.e3bda4ef.js" defer="defer"></script><script src="2_files/app.0dcafbf8.js" defer="defer"></script>
+
+    <script src="2_files/520.2bc2b00e.js" defer="defer"></script><script src="2_files/land-info.3da03ccd.js" defer="defer"></script>
+
+<div class="modal-backdrop fade show"></div></body></html>
