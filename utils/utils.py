@@ -1,4 +1,4 @@
-# utils/parsers/utils.py
+# utils/utils.py
 # -- coding: utf-8 --
 
 import json
