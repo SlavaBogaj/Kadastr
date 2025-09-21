@@ -6,3 +6,13 @@ FLAG_DEBUG: true  # true - увімкнено режим налагодженн�
 PDF_FILE_KADASTR_LIST: "CN_2515079481-1.pdf" # Назва PDF файлу зі списком кадастрових номерів
   
 PDF_OR_TEXT_LIST: true  # true - якщо список кадастрових номерів у PDF, false - якщо у текстовому файлі 
+
+DOWNLOAD_FOLDER_NAME: "Cadastr_dowland"
+DOWNLOAD_PATH_TYPE: "current_directory"
+CADASTRAL_NUMBERS_FILE: "coordinates.txt"
+URL_TEMPLATE: "https://e.land.gov.ua/back/cadaster/?cad_num="
+DOWNLOAD_TIMEOUT_SECONDS: 60
+WEB_ELEMENT_TIMEOUT_SECONDS: 30
+PAUSE_BETWEEN_REQUESTS_SECONDS: 1
+DOWNLOAD_PDF: true
+PDF_BUTTON_TEXT: "Завантажити документ в PDF"

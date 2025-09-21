@@ -36,9 +36,35 @@ FILE_EXPLICATION_OLD = "land_classifier_old.txt"
 FILE_EXPLICATION_NEW = "land_classifier_new.txt"
 
 # Ці значення будуть завантажені динамічно, коли потрібно буде
-PDF_FILE_KADASTR_LIST = load_config(CONFIG_DIR / CONFIG).get("PDF_FILE_KADASTR_LIST")
-FLAG_DEBUG = load_config(CONFIG_DIR / CONFIG).get("FLAG_DEBUG")
-FLAG_PDF_OR_TEXT_LIST = load_config(CONFIG_DIR / CONFIG).get("PDF_OR_TEXT_LIST")
+try:
+    config = load_config(CONFIG_DIR / CONFIG)
+    PDF_FILE_KADASTR_LIST = config.get("PDF_FILE_KADASTR_LIST")
+    FLAG_DEBUG = config.get("FLAG_DEBUG", False)
+    FLAG_PDF_OR_TEXT_LIST = config.get("PDF_OR_TEXT_LIST", True)
+    URL_TEMPLATE = config.get("URL_TEMPLATE", "https://e.land.gov.ua/back/cadaster/?cad_num=")
+    DOWNLOAD_TIMEOUT_SECONDS = config.get("DOWNLOAD_TIMEOUT_SECONDS", 60)
+    WEB_ELEMENT_TIMEOUT_SECONDS = config.get("WEB_ELEMENT_TIMEOUT_SECONDS", 30)
+    PAUSE_BETWEEN_REQUESTS_SECONDS = config.get("PAUSE_BETWEEN_REQUESTS_SECONDS", 1)
+    DOWNLOAD_PDF_ENABLED = config.get("DOWNLOAD_PDF", False)
+    PDF_BUTTON_TEXT = config.get("PDF_BUTTON_TEXT", "Завантажити документ в PDF")
+    
+    # DRIVER_DOWNLOAD_PATH тепер буде DATA_DIR_RAW (базова папка для всіх завантажень)
+    # Конкретні папки для кадастрових номерів створюються динамічно
+    DRIVER_DOWNLOAD_PATH = DATA_DIR_RAW
+    
+except Exception as e:
+    print(f"Помилка завантаження конфігурації: {e}")
+    # Значення за замовчуванням
+    PDF_FILE_KADASTR_LIST = None
+    FLAG_DEBUG = False
+    FLAG_PDF_OR_TEXT_LIST = True
+    URL_TEMPLATE = "https://e.land.gov.ua/back/cadaster/?cad_num="
+    DOWNLOAD_TIMEOUT_SECONDS = 60
+    WEB_ELEMENT_TIMEOUT_SECONDS = 30
+    PAUSE_BETWEEN_REQUESTS_SECONDS = 1
+    DOWNLOAD_PDF_ENABLED = False
+    PDF_BUTTON_TEXT = "Завантажити документ в PDF"
+    DRIVER_DOWNLOAD_PATH = DATA_DIR_RAW
 
 if FLAG_PDF_OR_TEXT_LIST:
     # Шлях до файлу з витягнутими кадастровими номерами
@@ -46,3 +72,5 @@ if FLAG_PDF_OR_TEXT_LIST:
 else:
     # Шлях до файлу з витягнутими кадастровими номерами
     DATA_FILE_KADASTR_LIST = DATA_DIR_RAW / "kadastr_numbers.txt"
+
+USER_HOME_DIR = pathlib.Path.home()
